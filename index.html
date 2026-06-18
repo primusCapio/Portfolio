@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Abhinav Prince — Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo"><span class="accent">~/</span>abhinav</div>
+    <ul class="nav-links">
+      <li><a href="#hero">home</a></li>
+      <li><a href="#skills">skills</a></li>
+      <li><a href="#projects">projects</a></li>
+      <li><a href="#certifications">certs</a></li>
+      <li><a href="#contact">contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">&#9776;</div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-content">
+      <div class="terminal-window">
+        <div class="terminal-bar">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="terminal-title">abhinav@portfolio ~ </span>
+        </div>
+        <div class="terminal-body">
+          <p class="terminal-line"><span class="prompt">$</span> whoami</p>
+          <h1 class="hero-name">Abhinav Prince</h1>
+          <p class="terminal-line"><span class="prompt">$</span> cat role.txt</p>
+          <p class="hero-role"><span class="typed" id="typed-role"></span><span class="cursor">|</span></p>
+          <p class="terminal-line"><span class="prompt">$</span> cat status.txt</p>
+          <p class="hero-status"><span class="accent">▶</span> B.Tech CSE @ Parul University &nbsp;|&nbsp; GPA: 7.94 &nbsp;|&nbsp; 5th Semester</p>
+          <p class="terminal-line"><span class="prompt">$</span> ./connect.sh</p>
+          <div class="hero-links">
+            <a href="https://github.com/primusCapio" target="_blank" class="btn-terminal">GitHub</a>
+            <a href="https://www.linkedin.com/in/abhinavprince0705/" target="_blank" class="btn-terminal">LinkedIn</a>
+            <a href="#contact" class="btn-terminal btn-accent">Hire Me</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-grid-bg"></div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title"><span class="accent">01.</span> skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-card-header"><span class="skill-icon">⟨/⟩</span> Languages</div>
+          <div class="skill-tags">
+            <span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">TypeScript</span>
+            <span class="tag">Java</span><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">SQL</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-card-header"><span class="skill-icon">⚙</span> Frameworks</div>
+          <div class="skill-tags">
+            <span class="tag">React.js</span><span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">Bootstrap</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-card-header"><span class="skill-icon">🛠</span> Tools</div>
+          <div class="skill-tags">
+            <span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">MySQL</span>
+            <span class="tag">MongoDB</span><span class="tag">REST APIs</span><span class="tag">Postman</span><span class="tag">VS Code</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-card-header"><span class="skill-icon">☁</span> Cloud & ML</div>
+          <div class="skill-tags">
+            <span class="tag">GCP Basics</span><span class="tag">Cloud Computing</span><span class="tag">Data Analysis</span><span class="tag">ML Fundamentals</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-card-header"><span class="skill-icon">◈</span> CS Concepts</div>
+          <div class="skill-tags">
+            <span class="tag">DSA</span><span class="tag">OOP</span><span class="tag">DBMS</span>
+            <span class="tag">OS</span><span class="tag">System Design</span><span class="tag">Computer Networks</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-card-header"><span class="skill-icon">◎</span> Engineering</div>
+          <div class="skill-tags">
+            <span class="tag">Agile/Scrum</span><span class="tag">Code Review</span><span class="tag">Unit Testing</span>
+            <span class="tag">Debugging</span><span class="tag">Version Control</span><span class="tag">Tech Docs</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title"><span class="accent">02.</span> projects</h2>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-folder">⬡</div>
+            <div class="project-links">
+              <a href="https://github.com/Heetpatel09/TimeWise" target="_blank" title="GitHub">⌥ GitHub</a>
+            </div>
+          </div>
+          <h3 class="project-name">TimeWise</h3>
+          <p class="project-desc">Full-stack university timetable generator automating conflict-free scheduling across <strong>50+ courses</strong> and <strong>20+ faculty</strong> — serving <strong>500+ students</strong> across 10+ departments. Built with a constraint-satisfaction algorithm and real-time conflict detection.</p>
+          <div class="project-metrics">
+            <span class="metric">80% effort ↓</span>
+            <span class="metric">30% query time ↓</span>
+            <span class="metric">500+ users</span>
+          </div>
+          <div class="project-tags">
+            <span class="tag-sm">React.js</span><span class="tag-sm">Node.js</span><span class="tag-sm">TypeScript</span>
+            <span class="tag-sm">MySQL</span><span class="tag-sm">JWT</span><span class="tag-sm">Vercel</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-folder">⬡</div>
+            <div class="project-links">
+              <a href="https://github.com/primusCapio" target="_blank" title="GitHub">⌥ GitHub</a>
+            </div>
+          </div>
+          <h3 class="project-name">SaalimStone</h3>
+          <p class="project-desc">Scalable full-stack e-commerce platform for a Kota stone & marble business — digitizing inventory and enabling 24/7 online orders. Features a real-time admin dashboard with revenue analytics and order management.</p>
+          <div class="project-metrics">
+            <span class="metric">0 → online</span>
+            <span class="metric">70% reporting time ↓</span>
+            <span class="metric">85%+ test coverage</span>
+          </div>
+          <div class="project-tags">
+            <span class="tag-sm">React.js</span><span class="tag-sm">Node.js</span><span class="tag-sm">TypeScript</span>
+            <span class="tag-sm">MySQL</span><span class="tag-sm">REST APIs</span><span class="tag-sm">Express.js</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications">
+    <div class="container">
+      <h2 class="section-title"><span class="accent">03.</span> certifications</h2>
+      <div class="certs-grid">
+        <div class="cert-card">
+          <div class="cert-issuer">IBM / Coursera</div>
+          <h3 class="cert-name">Python for Data Science, AI & Development</h3>
+          <p class="cert-desc">Data manipulation, NumPy, Pandas, APIs, Machine Learning fundamentals</p>
+          <div class="cert-footer">
+            <span class="cert-year">2024</span>
+            <span class="cert-badge">verified ✓</span>
+          </div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-issuer">Pearson</div>
+          <h3 class="cert-name">JavaScript & Web Development</h3>
+          <p class="cert-desc">ES6+, DOM manipulation, asynchronous programming, modern web standards</p>
+          <div class="cert-footer">
+            <span class="cert-year">2024</span>
+            <span class="cert-badge">verified ✓</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container contact-container">
+      <h2 class="section-title"><span class="accent">04.</span> contact</h2>
+      <p class="contact-sub">Currently looking for a <span class="accent">Software Engineering Internship</span>. My inbox is always open.</p>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <span class="contact-label">$ email</span>
+            <a href="mailto:abhinavprince0629@gmail.com" class="contact-val">abhinavprince0629@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">$ phone</span>
+            <span class="contact-val">+91-9693370336</span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">$ location</span>
+            <span class="contact-val">Vadodara, Gujarat, India</span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">$ linkedin</span>
+            <a href="https://www.linkedin.com/in/abhinavprince0705/" target="_blank" class="contact-val">abhinavprince0705</a>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <input type="text" placeholder="your_name" class="form-input" required />
+          <input type="email" placeholder="your_email@domain.com" class="form-input" required />
+          <textarea placeholder="// your message here..." class="form-input form-textarea" rows="5" required></textarea>
+          <button type="submit" class="btn-terminal btn-accent btn-full">./send_message.sh</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p><span class="accent">Abhinav Prince</span> &nbsp;·&nbsp; Designed & built with ❤ &nbsp;·&nbsp; <span class="accent">2026</span></p>
+    <p class="footer-sub">Aspiring Google SWE Intern &nbsp;·&nbsp; Open to opportunities</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
